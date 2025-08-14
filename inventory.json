@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Soap",
+        "category": "Personal Hygiene",
+        "quantity": 30,
+        "price": 100.0
+    },
+    {
+        "name": "Sukuma Wiki",
+        "category": "Fruit and Vegetables",
+        "quantity": 30,
+        "price": 20.0
+    },
+    {
+        "name": "Rice",
+        "category": "Cereals",
+        "quantity": 200,
+        "price": 200.0
+    },
+    {
+        "name": "Sugar",
+        "category": "Misc",
+        "quantity": 20,
+        "price": 150.0
+    }
+]
