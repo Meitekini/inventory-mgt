@@ -30,7 +30,7 @@ class InventoryManager:
 			if 0<= index < len(self.items):
 				removed = self.items.pop(index)
 				self.storage.save(self.items)
-				print(f"Deleted item: {removed[name]}")
+				print(f"Deleted item: {removed["name"]}")
 			else:	
 				print("Invalid index")
 		else:	
